@@ -439,7 +439,7 @@ class ConfigService {
           home,
           'Library',
           'Application Support',
-          'com.neogamelab.neostation',
+          'com.neogamelab.neostation.pr926',
         );
       } else {
         basePath = _getWindowsBasePath();
@@ -540,7 +540,7 @@ class ConfigService {
           home,
           'Library',
           'Application Support',
-          'com.neogamelab.neostation',
+          'com.neogamelab.neostation.pr926',
         );
       } else {
         basePath = _getWindowsBasePath();
