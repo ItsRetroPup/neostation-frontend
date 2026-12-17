@@ -29,9 +29,12 @@
       "app",
       "axf",
       "cci",
+      "cia",
       "cxi",
       "elf",
+      "z3dsx",
       "zcci",
+      "zcia",
       "zcxi"
     ]
   },
@@ -389,6 +392,17 @@
       "platforms": {
         "android": {
           "launch_arguments": "-n org.citra.citra_emu/org.citra.citra_emu.ui.EmulationActivity\n  -a android.intent.action.VIEW\n  -e GamePath {file.path}\n  --activity-clear-task\n  --activity-clear-top\n"
+        }
+      }
+    },
+    {
+      "name": "Standalone Thread3D",
+      "unique_id": "3ds.thread3d",
+      "is_retroachievements_compatible": false,
+      "description": "Thread3D, from the makers of Cocoon. Supported extensions: 3ds, cci, cxi, app, cia, 3dsx, zcci, zcxi, zcia, z3dsx.",
+      "platforms": {
+        "android": {
+          "launch_arguments": "-n org.thread3d.app/.LaunchActivity\n  -a android.intent.action.VIEW\n  -d {file.uri}\n  --activity-clear-task\n  --activity-clear-top\n"
         }
       }
     },
